@@ -1,0 +1,28 @@
+[project]
+name = "querybased-pdf-summarizer"
+version = "0.1.0"
+description = "DocInsight AI - Query-based PDF RAG Assistant (FastAPI + React)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.4.0",
+    "datasets>=2.20.0",
+    "fastapi>=0.115.0",
+    "groq>=0.37.1",
+    "langchain>=1.2.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.5",
+    "langchain-google-genai>=2.0.0",
+    "langchain-groq>=1.1.1",
+    "langchain-text-splitters>=1.1.0",
+    "pandas>=2.2.0",
+    "pillow>=10.0.0",
+    "pydantic>=2.7.0",
+    "pymupdf>=1.26.7",
+    "python-dotenv>=1.0.0",
+    "python-multipart>=0.0.21",
+    "ragas>=0.2.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=5.2.0",
+    "uvicorn[standard]>=0.30.0",
+]
