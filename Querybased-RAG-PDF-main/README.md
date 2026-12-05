@@ -211,7 +211,7 @@ torch
 
 ## 👨‍💻 Author
 
-**Saarthak Yadav**
+**Krishna Soni**
 B.Tech Software Engineering — 3rd Year
 DTU
 
