@@ -16,7 +16,7 @@ An intelligent research paper question-answering system built on a **Retrieval-A
 ---
 
 ## 🖥️ Deployed Link
-https://querybasedpdfsummarizer.streamlit.app/
+https://querybased-rag-pdf-production.up.railway.app/
 
 
 ```
